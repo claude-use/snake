@@ -4,7 +4,9 @@
 
 A small browser Snake game with a handheld-LCD look. No build step, no dependencies.
 
-**Play:** open `index.html` in a browser.
+**Play online:** https://claude-use.github.io/snake/
+
+**Play locally:** open `index.html` in a browser.
 
 **Controls**
 - Arrow keys or WASD: steer
