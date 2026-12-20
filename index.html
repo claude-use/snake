@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="device">
+    <header class="readout">
+      <div><span class="label">Score</span> <output id="score">0</output></div>
+      <div><span class="label">Best</span> <output id="best">0</output></div>
+    </header>
+
+    <div class="screen">
+      <canvas id="board" width="400" height="400" aria-label="Snake game board"></canvas>
+    </div>
+
+    <div class="actions">
+      <button id="pause" type="button">Pause</button>
+      <button id="restart" type="button">Restart</button>
+    </div>
+
+    <div class="pad" aria-label="Touch controls">
+      <button type="button" data-dir="up" aria-label="Up">&#9650;</button>
+      <button type="button" data-dir="left" aria-label="Left">&#9664;</button>
+      <button type="button" data-dir="down" aria-label="Down">&#9660;</button>
+      <button type="button" data-dir="right" aria-label="Right">&#9654;</button>
+    </div>
+
+    <p class="hint">Arrow keys or WASD to steer. Space pauses. Enter restarts.</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

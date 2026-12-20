@@ -1,0 +1,80 @@
+:root {
+  --lcd: #a8b58c;
+  --lcd-ink: #1e2a1b;
+  --shell: #2d322b;
+  --shell-edge: #444b40;
+  --label: #c9d2b4;
+  --font: "Courier New", ui-monospace, Menlo, Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; margin: 0; }
+
+body {
+  display: grid;
+  place-items: center;
+  background: #161914;
+  color: var(--label);
+  font-family: var(--font);
+}
+
+.device {
+  width: min(92vw, 460px);
+  padding: 18px 18px 14px;
+  background: var(--shell);
+  border: 2px solid var(--shell-edge);
+  border-radius: 22px 22px 40px 40px;
+  display: grid;
+  gap: 12px;
+}
+
+.readout {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+}
+.readout .label { opacity: 0.7; }
+.readout output { font-weight: 700; font-size: 1.25rem; }
+
+.screen {
+  background: var(--lcd);
+  padding: 10px;
+  border: 3px solid #12150f;
+  border-radius: 6px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  image-rendering: pixelated;
+  touch-action: none;
+}
+
+.actions { display: flex; gap: 10px; }
+
+button {
+  font: inherit;
+  color: var(--label);
+  background: var(--shell-edge);
+  border: 2px solid #5a6254;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+button:hover { background: #50584a; }
+button:active { transform: translateY(1px); }
+button:focus-visible { outline: 3px solid #f2e394; outline-offset: 2px; }
+.actions button { flex: 1; }
+
+.pad {
+  display: none;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.pad button { padding: 14px 0; font-size: 1.2rem; }
+@media (pointer: coarse) { .pad { display: grid; } }
+
+.hint { margin: 0; font-size: 0.8rem; opacity: 0.65; text-align: center; }
